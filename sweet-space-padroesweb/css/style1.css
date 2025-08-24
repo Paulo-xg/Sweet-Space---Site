@@ -1,0 +1,73 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Afacad:ital,wght@0,400..700;1,400..700&family=Italiana&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+body {
+    font-size: 18px;
+    font-family: 'Afacad', sans-serif; /* Fonte extraída do Google fonts */
+    background-color: #fdf7ef;  
+    color: #5a2a27;
+    padding: 20px;
+    }
+.titulo {
+    display: flex;
+    gap: 30%;
+    font-weight: bold;
+    text-align: center;
+    color: #b33939;
+    font-size: 62px;
+    margin-bottom: 50px;
+    font-family: 'Italiana', cursive; /* Fonte extraída do Google fonts */
+    }
+.doce {
+    font-size: 32px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #d94f4f;
+    padding-bottom: 10px;
+    }
+.doce_nome {
+    padding: 15px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    }
+.doce_titulo {
+    margin-bottom: 25px;
+    }
+.doce_nome_titulo {
+    font-size: 33px;
+    color: #b33939;
+    font-weight: bold;
+    }
+.doce_nome_descricao {
+    margin-top: 5px;
+    font-size: 20px;
+    }
+.doce_preco {
+    color: #aa0303;
+    font-weight: bolder;
+}
+.doce_tabela {
+    background-color: #fff0e6;
+    border: 1px solid #f0ccc5;
+    margin-top: 10px;
+}
+.rodape {
+    background-color: #ccc1c7;
+    border-top: 1px solid #f0ccc5;
+    padding: 10px 0;
+    text-align: center;
+    }
+.retorno {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #b33939;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    border-bottom: 1px solid #b33939;
+    border-right: 1px solid #b33939;
+    padding: 5px 10px;
+    border-radius: 5px;
+    }
